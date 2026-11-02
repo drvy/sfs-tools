@@ -1,0 +1,4 @@
+{
+  "flag1": "s2c:gmFlag=1",
+  "coin": "c2s:coin=999999;cmd=app.demo.command"
+}
